@@ -159,7 +159,7 @@ map_plot
 ``` r
 # Eurostat reason codes, mapped to labels explicitly
 reason_codes <- c(DIF = "Difficulty", FIN = "Financial reasons", OTH = "Other",
-                  TIME = "No time", NINT = "No interest")
+                  NTIME = "No time", NINT = "No interest")
 print(unique(reasons_countries$reason))  # check every code is in reason_codes
 ```
 
